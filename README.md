@@ -39,5 +39,4 @@ curl -X POST http://localhost:8000/api/agent/request/ \
   -d '{"action_type": "payment.spend", "summary": "Buy a server", "amount": 50.00, "target": "aws.example.com"}'
 ```
 
-## Note
-This is a single-user local development tool with no dashboard login.
+
